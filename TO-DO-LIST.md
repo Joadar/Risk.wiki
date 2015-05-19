@@ -1,4 +1,4 @@
-````Liste des choses à développer : 
+Liste des choses à développer : 
 
 * ## Webservice
     * ### Accès aux scores
@@ -16,7 +16,7 @@
 
     * ### Nouvelle partie
         * Choix de l'équipe (couleur)
-        * Choix de la carte
+        * Choix de la carte **- FAIT**
 
     * ### Statistiques
         * Nombre de partie gagnées
