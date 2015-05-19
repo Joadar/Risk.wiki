@@ -15,6 +15,7 @@ Liste des choses à développer :
         * Récupération de la carte existante
 
     * ### Nouvelle partie
+        * Choix de l'équipe (couleur)
         * Choix de la carte
 
     * ### Statistiques
